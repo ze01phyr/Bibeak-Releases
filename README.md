@@ -6,7 +6,7 @@
 
 | 版本 | 下载页 |
 | --- | --- |
-| Windows 羽瞰点-集成战略 5.0.0 | [安装包和便携版](https://github.com/ze01phyr/Bibeak-Releases/releases/tag/yukanten-v5.0.0) |
+| Windows 羽瞰点-集成战略 5.0.1 | [安装包和便携版](https://github.com/ze01phyr/Bibeak-Releases/releases/tag/yukanten-v5.0.1) |
 | Windows 羽瞰点 4.x（历史版本） | [4.0.4](https://github.com/ze01phyr/Bibeak-Releases/releases/tag/yukanten-v4.0.4) · [4.0.3](https://github.com/ze01phyr/Bibeak-Releases/releases/tag/yukanten-v4.0.3) · [4.0.0](https://github.com/ze01phyr/Bibeak-Releases/releases/tag/yukanten-v4.0.0) |
 | Windows Bibeak启动器 4.0.0 | [启动器](https://github.com/ze01phyr/Bibeak-Releases/releases/tag/bibeak-v4.0.0) |
 | 安卓版 1.0.0 | [Android](https://github.com/ze01phyr/Bibeak-Releases/releases/tag/android-v1.0.0) |
